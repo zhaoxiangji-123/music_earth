@@ -1,0 +1,8 @@
+# 运行时由「准备环境.cmd」自动下载，不入库
+runtime/
+# 日志与临时文件
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
